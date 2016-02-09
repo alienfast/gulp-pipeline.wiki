@@ -22,4 +22,5 @@
 
 
 ## References
+- http://blog.bugsnag.com/replacing-the-rails-asset-pipeline-with-gulp
 - https://unboxed.co/blog/replacing-the-asset-pipeline-with-gulp/
