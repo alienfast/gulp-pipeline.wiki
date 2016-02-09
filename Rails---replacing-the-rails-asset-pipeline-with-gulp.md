@@ -3,6 +3,9 @@
 1. Turn off the asset pipeline
     ```ruby
     config.assets.enabled = false
+    ```
+1. Turn off asset generation
+    ```ruby
     config.generators do |g|
       g.assets false
     end
