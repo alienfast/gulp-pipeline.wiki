@@ -21,7 +21,7 @@
     - uglifier
     - therubyracer
 
-1. Remove `require 'rails/all'` from your `application.rb` and replace with `require 'gulp/pipeline/rails/all_except_sprockets'
+1. Remove `require 'rails/all'` from your `application.rb` and replace with `require 'gulp/pipeline/rails/all_except_sprockets'`
 
 
 ## References
