@@ -1,4 +1,5 @@
 **work in progress**
+**additional gem coming soon to fill the gap and remove sprockets**
 
 1. Turn off the asset pipeline
 
@@ -19,6 +20,8 @@
     - rails-less
     - uglifier
     - therubyracer
+
+1. Remove `require 'rails/all'` from your `application.rb` and replace with `require 'gulp/pipeline/rails/all_except_sprockets'
 
 
 ## References
